@@ -1,0 +1,49 @@
+{
+  "client": "サンプルカフェ",
+  "period": "2026-05-01〜2026-05-31",
+  "account_summary": {
+    "followers_end": 3240,
+    "followers_change": 186,
+    "reach": 48200,
+    "impressions": 92100,
+    "profile_visits": 2150,
+    "website_taps": 142,
+    "engagement_rate": 4.8
+  },
+  "previous_summary": {
+    "followers_end": 3054,
+    "followers_change": 98,
+    "reach": 39500,
+    "impressions": 80300,
+    "profile_visits": 1780,
+    "website_taps": 110,
+    "engagement_rate": 3.9
+  },
+  "follower_trend": [
+    { "date": "5/1", "followers": 3054 },
+    { "date": "5/8", "followers": 3110 },
+    { "date": "5/15", "followers": 3168 },
+    { "date": "5/22", "followers": 3205 },
+    { "date": "5/29", "followers": 3240 }
+  ],
+  "posts": [
+    { "date": "5/3", "type": "リール", "title": "新作スイーツ紹介", "reach": 12800, "plays": 18200, "likes": 540, "comments": 32, "saves": 210, "shares": 88 },
+    { "date": "5/10", "type": "フィード", "title": "店内の雰囲気3選", "reach": 6400, "likes": 320, "comments": 18, "saves": 95, "shares": 22 },
+    { "date": "5/17", "type": "リール", "title": "1日の仕込み密着", "reach": 21500, "plays": 34000, "likes": 980, "comments": 64, "saves": 430, "shares": 150 },
+    { "date": "5/24", "type": "フィード", "title": "季節限定メニュー", "reach": 5100, "likes": 240, "comments": 9, "saves": 60, "shares": 12 }
+  ],
+  "findings": [
+    "「仕込み密着」リールがリーチ21,500で今月最高。プロセス系コンテンツが保存・シェアともに強い。",
+    "フィード投稿はリーチが伸び悩み（平均5,750）。リールとの差が拡大している。",
+    "プロフィールアクセスが前月比+20.8%。リーチ増がプロフィール流入につながっている。"
+  ],
+  "actions": [
+    "プロセス系・密着系リールの投稿頻度を週1→週2に増やす。",
+    "フィードはカルーセル(保存狙い)のノウハウ系に寄せ、1枚目のフックを強化。",
+    "リンククリックが伸びているため、ハイライト導線とプロフィールCTAを見直す。"
+  ],
+  "next_plan": [
+    "6月はリール6本（うちプロセス系3本）/フィード4本を計画。",
+    "保存率の高い投稿フォーマットをテンプレ化して制作時間を短縮。"
+  ]
+}

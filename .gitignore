@@ -1,0 +1,13 @@
+# 生成物・作業ファイル
+*.xlsx
+!templates/*.xlsx
+__pycache__/
+*.pyc
+/tmp/
+.DS_Store
+
+# スクショ・クライアント素材（機密のため誤コミット防止）
+*.png
+*.jpg
+*.jpeg
+!docs/**/*.png
